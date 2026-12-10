@@ -24,9 +24,9 @@
     "@angular/compiler-cli": "^22.2.4",
     "@angular/language-service": "^22.2.4",
     "angular-cli-ghpages": "^3.1.0",
-    "jsdom": "^27.0.0",
+    "jsdom": "^31.1.0",
     "typescript": "~6.0.3",
-    "vitest": "^4.0.8"
+    "vitest": "^5.1.2"
   },
   "prettier": {
     "trailingComma": "es5",
